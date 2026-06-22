@@ -1,17 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
+
+<!-- ============================================================
+     HEAD — Document setup, fonts & stylesheets
+     ============================================================ -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pricing Plans — HTML version</title>
+
+    <!-- Google Fonts: preconnect speeds up font loading -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Inter — weights 400–700 used across the page -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Local stylesheet — all layout & component styles -->
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
+
+    <!-- Page badge — fixed label showing this is the static HTML version -->
     <p class="page-label"><strong>HTML version</strong> — static markup</p>
+
+    <!-- ============================================================
+         PRICING CARDS — Side-by-side plan comparison
+         ============================================================ -->
     <div class="cards-container">
+
+        <!-- HOBBY CARD — Free tier -->
         <div class="card">
             <div class="card-top">
                 <h3 class="card-title">Hobby</h3>
@@ -36,8 +54,11 @@
                     </ul>
                 </div>
             </div>
+            <!-- Secondary CTA — muted pill button -->
             <button class="download-button secondary">Download</button>
         </div>
+
+        <!-- PRO CARD — Paid tier -->
         <div class="card">
             <div class="card-top">
                 <h3 class="card-title">Pro</h3>
@@ -67,8 +88,43 @@
                     </ul>
                 </div>
             </div>
+            <!-- Primary CTA — dark filled pill button -->
             <button class="download-button primary">Get Pro</button>
         </div>
+
+        <!-- ENTERPRISE CARD — Custom tier for teams -->
+        <div class="card">
+            <div class="card-top">
+                <h3 class="card-title">Enterprise</h3>
+                <p class="card-price">
+                    <span class="card-price-amount">Custom</span>
+                </p>
+                <div class="card-content">
+                    <p class="includes-text">Everything in Pro, plus:</p>
+                    <ul class="features-list">
+                        <li>
+                            <span class="checkmark">✓</span>
+                            SSO and SAML
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Dedicated support
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Team billing and admin
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Custom security review
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Secondary CTA — muted pill button -->
+            <button class="download-button secondary">Contact sales</button>
+        </div>
+
     </div>
 </body>
 </html>
